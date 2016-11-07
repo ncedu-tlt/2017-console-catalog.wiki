@@ -8,25 +8,18 @@
 
 ### Category
 
-| Поле | Тип        |
-|------|------------|
-| id   | BigInteger |
-| name | String     |
+| Поле | Тип    |
+|------|--------|
+| id   | long   |
+| name | String |
 
-### Char
+### Characteristic
 
-| Поле     | Тип        |
-|----------|------------|
-| id       | BigInteger |
-| name     | String     |
-| category | Category   |
-
-### CharValue
-
-| Поле  | Тип    |
-|-------|--------|
-| char  | Char   |
-| value | String |
+| Поле       | Тип    |
+|------------|--------|
+| id         | long   |
+| name       | String |
+| categoryId | long   |
 
 ### Product
 
@@ -34,10 +27,17 @@
 |-------------|-----------------|
 | id          | BigInteger      |
 | name        | String          |
-| category    | Category        |
-| chars       | List<CharValue> |
+| categoryId  | long            |
 | description | String          |
 | price       | BigDecimal      |
+
+### CharacteristicValue
+
+| Поле              | Тип    |
+|-------------------|--------|
+| characteristicId  | long   |
+| productId         | long   |
+| value             | String |
 
 
 
