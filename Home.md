@@ -23,13 +23,13 @@
 
 ### Product
 
-| Поле        | Тип             |
-|-------------|-----------------|
-| id          | BigInteger      |
-| name        | String          |
-| categoryId  | long            |
-| description | String          |
-| price       | BigDecimal      |
+| Поле        | Тип        |
+|-------------|------------|
+| id          | long       |
+| name        | String     |
+| categoryId  | long       |
+| description | String     |
+| price       | BigDecimal |
 
 ### CharacteristicValue
 
