@@ -57,3 +57,4 @@
 
 
 
+![test](https://github.com/ncedu-tlt/console-catalog/blob/master/img/payment_form.png?raw=true)
