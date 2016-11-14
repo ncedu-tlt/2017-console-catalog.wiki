@@ -22,6 +22,12 @@
 
 # Модель
 
+## Диаграмма
+
+![Data Structure](https://raw.githubusercontent.com/ncedu-tlt/console-catalog/master/docs/images/data_structure.png)
+
+## Классы
+
 ### Category
 
 | Поле | Тип    |
