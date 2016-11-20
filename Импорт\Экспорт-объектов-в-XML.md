@@ -31,10 +31,10 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
 
 В первую очередь на нужно создать класс который будет содержать своим полем ссылку на коллекцию объектов или на конкретный объект.
 
-`
+    `
 
-       Этот элемент будет базовым в структуре xml файла
-       @XmlRootElement
+       //Этот элемент будет базовым в структуре xml файла
+      // @XmlRootElement
   public class Catalog {
     private List<Product> products;
 
@@ -64,14 +64,14 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
         this.products = products;
         }
       }
-`
+    `
 ## Этап 2 - создание непосредственно самих объектов которые нужно сохранить в XML. 
 
 Парсер находит поле с отмеченные сеттером и вызывает соответствующий геттер, после чего переходит к его содержимому, а именно к новым объектам имеющим аннотацию @XMLElement, в данном случае начинается перебор коллекции, однако если элемент коллекции имеет вложенный класс, то парсер продолжает движение по иерархии объекта и уходит в него:
 
 
-`
-   public class Product {
+   `
+     public class Product {
     private String name;
     private int price;
     private Adress adress;
@@ -126,10 +126,10 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
          }
      }
 
-`
+    `
 Пока в иерархии присутствуют аннотации парсер будет продолжать читать поля объекта объекта:
 
-`
+    `
      public class Adress {
       private String city;
       private String street;
@@ -212,16 +212,16 @@ public class Main {
         } catch (Exception e) {
             e.printStackTrace();
 
-        }
+          }
+       }
     }
-}
 
-`
+    `
 Полученный XML файл
 
-`
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalog>
+    `
+    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+   <catalog>
     <products>
         <adress>
             <city>Toglytti</city>
@@ -253,14 +253,14 @@ public class Main {
         </adress>
         <name>Split system</name>
         <price>52000</price>
-    </products>
-</catalog>
+        </products>
+     </catalog>
 
-`
+   `
 ## Этап 3 Запись чтение данных из xml файла.
 
 Для чтения данных из XML используется Анмаршаллер. Он принимает в качестве аргумента путь к уже существующему объекту, а так же класс загружаемого объекта. На выходе мы получим экземпляр указанного объекта с полями содержащими данные из указанного файла. Для наглядности внесем изменения в полученный фал и добавим еще 10 записей продукта.
-`
+    `
     public class Main {
     public static void main(String[] args) {
         //   Для анмаршалинга нам понадобится ссылка на объект загружаемого файла.
@@ -295,7 +295,7 @@ public class Main {
             System.out.println("City: " + p.getAdress().getCity());
             System.out.println("Street: " + p.getAdress().getStreet());
             System.out.println("============================");
-        }
+          }
+       }
     }
-}
-`
+  `
