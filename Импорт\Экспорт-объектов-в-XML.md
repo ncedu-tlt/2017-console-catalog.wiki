@@ -117,10 +117,14 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
        retun discription;
     }
 
+
+
     /*
     * Обратите внимание что поле description не имеет аннотации соответственно 
     * оно будет проигнорировано парсером. 
-    */       
+    */    
+
+   
     public void setDescription(String description) {
        this.description = description;
          }
@@ -253,17 +257,21 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
           <price>52000</price>
        </products>
      </catalog>
-## Этап 3 Запись чтение данных из xml файла.
+## Этап 3 Чтение данных из xml файла.
 
 Для чтения данных из XML используется Анмаршаллер. Он принимает в качестве аргумента путь к уже существующему объекту, а так же класс загружаемого объекта. На выходе мы получим экземпляр указанного объекта с полями содержащими данные из указанного файла. Для наглядности внесем изменения в полученный фал и добавим еще 10 записей продукта.
     
     public class Main {
     public static void main(String[] args) {
+
         //   Для анмаршалинга нам понадобится ссылка на объект загружаемого файла.
         Catalog catalog = null;
+
         //   Путь к импортируемому файлу
         File file = new File("out/test.xml");
+
         try {
+
             // Экземпляр улиты JAXB в качестве аргумента принимающая ссылку на класс принимаемого объекта    
             JAXBContext jaxbContext = JAXBContext.newInstance(Catalog.class);
             
