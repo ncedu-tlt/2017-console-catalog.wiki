@@ -302,5 +302,8 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
           }
        }
     }
-  
+  ## Результат проверки: 
 ![](https://pp.vk.me/c604627/v604627931/199ac/O_LoNZVyaY4.jpg)
+
+ Ссылка на исходники:
+https://github.com/jegius/marshallingtest.git
