@@ -39,7 +39,7 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
       private List<Product> products;
 
 
-      Публичный конструктор по умолчанию
+      //Публичный конструктор по умолчанию
       public Catalog() {
       this.products = new ArrayList<>();
       }
