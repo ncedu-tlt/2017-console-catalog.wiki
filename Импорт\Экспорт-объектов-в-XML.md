@@ -273,14 +273,16 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
 
         try {
 
-            // Экземпляр улиты JAXB в качестве аргумента принимающая ссылку на класс принимаемого объекта    
+            // Экземпляр улиты JAXB в качестве аргумента 
+            //принимающая ссылку на класс принимаемого объекта    
             JAXBContext jaxbContext = JAXBContext.newInstance(Catalog.class);
             
             // Экземпляр анмаршаллера
             Unmarshaller unmarshaller = jaxbContext.createUnmarshaller();
             
             // Получаемый при анмаршаллинге файл будет типа Object, 
-            // поэтому для того чтобы сохранить его понадобится привести его к соответствующему типу
+            // поэтому для того чтобы сохранить его
+            // понадобится привести его к соответствующему типу
             catalog = (Catalog) unmarshaller.unmarshal(file);
             System.out.println("File Import was successful! Path: '" + file.getPath() + "'");
 
