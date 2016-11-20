@@ -33,13 +33,13 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
 
 `
 
-Этот элемент будет базовым в структуре xml файла
-@XmlRootElement
-public class Catalog {
+       Этот элемент будет базовым в структуре xml файла
+       @XmlRootElement
+  public class Catalog {
     private List<Product> products;
 
 
-Публичный конструктор по умолчанию
+    Публичный конструктор по умолчанию
     public Catalog() {
         this.products = new ArrayList<>();
     }
@@ -71,7 +71,7 @@ public class Catalog {
 
 
 `
-public class Product {
+   public class Product {
     private String name;
     private int price;
     private Adress adress;
@@ -91,7 +91,7 @@ public class Product {
     public Adress getAdress() {
         return adress;
     }
-//Адрес передается по структуре как внутренний объект
+    //Адрес передается по структуре как внутренний объект
     @XmlElement
     public void setAdress(Adress adress) {
         this.adress = adress;
@@ -123,15 +123,17 @@ public class Product {
     */       
     public void setDescription(String description) {
        this.description = description;
-    }
-}
+         }
+     }
+
 `
 Пока в иерархии присутствуют аннотации парсер будет продолжать читать поля объекта объекта:
-`
-public class Adress {
-    private String city;
-    private String street;
 
+`
+     public class Adress {
+      private String city;
+      private String street;
+ 
     public Adress() {
     }
 
