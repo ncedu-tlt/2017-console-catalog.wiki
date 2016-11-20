@@ -33,14 +33,13 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
 
 `
 
-
-//Этот элемент будет базовым в структуре xml файла
+Этот элемент будет базовым в структуре xml файла
 @XmlRootElement
 public class Catalog {
     private List<Product> products;
 
 
-//Публичный конструктор по умолчанию
+Публичный конструктор по умолчанию
     public Catalog() {
         this.products = new ArrayList<>();
     }
@@ -63,11 +62,8 @@ public class Catalog {
     @XmlElement(name = "ProductList")
     public void setProducts(List<Product> products) {
         this.products = products;
-    }
-  }
-
-
-
+        }
+      }
 `
 ## Этап 2 - создание непосредственно самих объектов которые нужно сохранить в XML. 
 
