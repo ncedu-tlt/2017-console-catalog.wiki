@@ -31,39 +31,39 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
 
 В первую очередь на нужно создать класс который будет содержать своим полем ссылку на коллекцию объектов или на конкретный объект.
 
-    `
-
-       //Этот элемент будет базовым в структуре xml файла
-      // @XmlRootElement
-  public class Catalog {
-    private List<Product> products;
-
-
-    Публичный конструктор по умолчанию
-    public Catalog() {
-        this.products = new ArrayList<>();
-    }
     
-    public boolean add(Product product) {
-        if (product != null) {
-            products.add(product);
-            return true;
-        }
-        return false;
-    }
 
-    public List<Product> getProducts() {
-        return products;
-    }
-    /*
-     * Аннотация к коллекции по умолчанию в xml будет загружаться название поля,
-     * при желании можно заменить присвоив свое значение следующим образом:
-     */  
-    @XmlElement(name = "ProductList")
-    public void setProducts(List<Product> products) {
-        this.products = products;
-        }
+      //Этот элемент будет базовым в структуре xml файла
+      // @XmlRootElement
+      public class Catalog {
+      private List<Product> products;
+
+
+      Публичный конструктор по умолчанию
+      public Catalog() {
+      this.products = new ArrayList<>();
       }
+    
+      public boolean add(Product product) {
+         if (product != null) {
+              products.add(product);
+              return true;
+          }
+          return false;
+      }
+
+       public List<Product> getProducts() {
+          return products;
+       }
+       /*
+        * Аннотация к коллекции по умолчанию в xml будет загружаться название поля,
+        * при желании можно заменить присвоив свое значение следующим образом:
+        */  
+        @XmlElement(name = "ProductList")
+        public void setProducts(List<Product> products) {
+            this.products = products;
+            }
+         }
     `
 ## Этап 2 - создание непосредственно самих объектов которые нужно сохранить в XML. 
 
