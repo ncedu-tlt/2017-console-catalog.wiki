@@ -91,7 +91,8 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
     public Adress getAdress() {
         return adress;
     }
-    //Адрес передается по структуре как внутренний объект
+    //Перед переходом к остальным даннм парсер войдет в объект адрес
+    // и извлекет из него все помеченные атрибуты.
     @XmlElement
     public void setAdress(Adress adress) {
         this.adress = adress;
