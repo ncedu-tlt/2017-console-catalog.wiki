@@ -34,7 +34,7 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
     
 
       //Этот элемент будет базовым в структуре xml файла
-      // @XmlRootElement
+       @XmlRootElement
       public class Catalog {
       private List<Product> products;
 
