@@ -264,7 +264,7 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
     public class Main {
     public static void main(String[] args) {
 
-        //   Для анмаршалинга нам понадобится ссылка на объект загружаемого файла.
+        //   Для анмаршалинга нам понадобится ссылка на объект загружаемого из ![](https://pp.vk.me/c604627/v604627931/199ac/O_LoNZVyaY4.jpg)файла.
         Catalog catalog = null;
 
         //   Путь к импортируемому файлу
@@ -303,3 +303,4 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
        }
     }
   
+![](https://pp.vk.me/c604627/v604627931/199ac/O_LoNZVyaY4.jpg)
