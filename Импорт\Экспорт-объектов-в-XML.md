@@ -32,6 +32,8 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
 В первую очередь на нужно создать класс который будет содержать своим полем ссылку на коллекцию объектов или на конкретный объект.
 
 `
+
+
 //Этот элемент будет базовым в структуре xml файла
 @XmlRootElement
 public class Catalog {
@@ -62,7 +64,9 @@ public class Catalog {
     public void setProducts(List<Product> products) {
         this.products = products;
     }
-}
+  }
+
+
 
 `
 ## Этап 2 - создание непосредственно самих объектов которые нужно сохранить в XML. 
