@@ -57,7 +57,7 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
        }
        /*
         * По умолчанию в xml в качестве названия тегов будет загружаться название поля,
-        * при желании можно заменить присвоив свое значение следующим образом:
+        * при желании можно заменить их присвоив свое значение следующим образом:
         */  
         @XmlElement(name = "ProductList")
         public void setProducts(List<Product> products) {
