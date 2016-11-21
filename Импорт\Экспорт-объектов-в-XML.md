@@ -265,7 +265,7 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
     public class Main {
     public static void main(String[] args) {
 
-        //   Для анмаршалинга нам понадобится ссылка на объект загружаемого из 
+        //   Для анмаршалинга нам понадобится ссылка на объект который мы сохраняем
         Catalog catalog = null;
 
         //   Путь к импортируемому файлу
@@ -282,7 +282,7 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
             
             // Получаемый при анмаршаллинге файл будет типа Object, 
             // поэтому для того чтобы сохранить его
-            // понадобится привести его к соответствующему типу
+            // понадобится привести его к нужному типу
             catalog = (Catalog) unmarshaller.unmarshal(file);
             System.out.println("File Import was successful! Path: '" + file.getPath() + "'");
 
