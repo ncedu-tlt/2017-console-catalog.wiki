@@ -95,6 +95,8 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
     public Adress getAdress() {
         return adress;
     }
+
+
     //Перед переходом к остальным даннм парсер войдет в объект адрес
     // и извлекет из него все помеченные атрибуты.
     @XmlElement
