@@ -55,10 +55,14 @@ https://www.youtube.com/watch?v=DwMjuUHkAjU
        public List<Product> getProducts() {
           return products;
        }
+
+
        /*
         * По умолчанию в xml в качестве названия тегов будет загружаться название поля,
         * при желании можно заменить их присвоив свое значение следующим образом:
         */  
+
+
         @XmlElement(name = "ProductList")
         public void setProducts(List<Product> products) {
             this.products = products;
